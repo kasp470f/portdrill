@@ -5,6 +5,7 @@
 ### Added
 
 ### Fixed
+- ([`3eff2d5`](https://github.com/kasp470f/portdrill/commit/3eff2d59b9f95279004b373560a6917af3b5fd2d)) fix: clear a rule's error once it has been resolved - @kasp470f ([#73](https://github.com/kasp470f/portdrill/pull/73))
 
 ## v0.4.4 - (2026-11-26)
 
